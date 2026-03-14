@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../BDDLab/BDDLab.csproj" Id="da395404-2f81-4152-915e-f2881c3347da">
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+  <Project Path="../RevitApp/RevitApp.csproj" Id="f46ae767-6121-4b4d-a716-06f5e17e9813">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="../RevitUI/RevitUI/RevitUI.csproj" Id="60610068-fb79-4aa5-a7d2-183d9ac61da8" />
+  <Project Path="RevitCommand.csproj" Id="c143d3b3-e501-4288-9af1-8865a5558af9">
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="Debug|Any CPU" Project="x64" />
+  </Project>
+</Solution>
